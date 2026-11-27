@@ -1,0 +1,7 @@
+SpendWise Sample Expense Summary
+--------------------------------
+Sample month: November 2026
+Total sample expenses: INR 2303.00
+Number of entries: 16
+Highest spending category: Food
+Note: These are fictional sample records for project demonstration.
